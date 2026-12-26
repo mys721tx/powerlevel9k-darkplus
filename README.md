@@ -10,6 +10,9 @@ A dark plus color theme for
 
 Works with [Powerlevel10k](https://github.com/romkatv/powerlevel10k) too.
 
+See also [powerlevel9k-darkmodern](https://github.com/mys721tx/powerlevel9k-darkmodern)
+and [powerlevel9k-dark2026](https://github.com/mys721tx/powerlevel9k-dark2026).
+
 ## Usage
 
 ### With [Zinit](https://github.com/zdharma-continuum/zinit)
