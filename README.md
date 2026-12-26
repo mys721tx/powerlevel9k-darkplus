@@ -12,7 +12,7 @@ Works with [Powerlevel10k](https://github.com/romkatv/powerlevel10k) too.
 
 ## Usage
 
-### With zplugin
+### With [Zinit](https://github.com/zdharma-continuum/zinit)
 
 ```zsh
 ...
@@ -22,6 +22,7 @@ _config_powerline_custom() {
                 context
                 dir
                 dir_writable
+                virtualenv
                 vcs
         )
 
@@ -35,10 +36,19 @@ _config_powerline_custom() {
         POWERLEVEL9K_SHORTEN_DIR_LENGTH=1
 }
 
-zplugin light mys721tx/powerlevel9k-darkplus
-zplugin ice atinit"_config_powerline;_config_powerline_custom"
-zplugin light romkatv/powerlevel10k
+zinit light mys721tx/powerlevel9k-darkplus
+zinit ice atinit"_config_powerline;_config_powerline_custom"
+zinit light romkatv/powerlevel10k
 ...
+```
+
+## Colors
+
+The theme colors every built-in Powerlevel10k segment. To change a color, set
+its variable in `_config_powerline_custom`:
+
+```zsh
+POWERLEVEL9K_CONTEXT_REMOTE_BACKGROUND='29'
 ```
 
 ## License
