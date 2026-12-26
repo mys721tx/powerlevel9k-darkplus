@@ -51,6 +51,9 @@ its variable in `_config_powerline_custom`:
 POWERLEVEL9K_CONTEXT_REMOTE_BACKGROUND='29'
 ```
 
+To print sample prompts, run `zsh tools/preview.zsh`. Pass theme files to compare
+them.
+
 ## License
 
 [GNU General Public License, version 3](http://www.gnu.org/licenses/gpl-3.0.html)
